@@ -1,0 +1,101 @@
+.card {
+    background: #fff;
+    color: #222;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    max-width: 1200px;
+    margin: 2rem auto;
+    font-family: "Poppins", sans-serif;
+}
+
+.sec-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #ff4f70;
+    padding-left: 10px;
+    letter-spacing: 1px;
+    color: #333;
+}
+
+.grid-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.song {
+    background: #f8f8f8;
+    border-radius: 10px;
+    padding: 1.2rem;
+    transition: all 0.3s ease;
+    border: 1px solid #e6e6e6;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.song:hover {
+    transform: translateY(-5px);
+    border-color: #ff4f70;
+    box-shadow: 0 4px 15px rgba(255, 79, 112, 0.25);
+}
+
+.name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 0.3rem;
+}
+
+.muted {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 0.8rem;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 0.95rem;
+    color: #ff4f70;
+    font-weight: 500;
+}
+
+.btn {
+    background: linear-gradient(135deg, #ff4f70, #ff7c2a);
+    color: white;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #ff7c2a, #ff4f70);
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 1rem;
+    }
+
+    .sec-title {
+        font-size: 1.5rem;
+    }
+
+    .song {
+        padding: 1rem;
+    }
+
+    .btn {
+        padding: 0.4rem 1rem;
+    }
+}

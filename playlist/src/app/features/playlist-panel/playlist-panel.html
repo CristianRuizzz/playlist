@@ -1,0 +1,19 @@
+<section class="card cart">
+    <h2 class="sec-title">PlayList</h2>
+
+    <div *ngIf="songs.length === 0" class="empty muted">
+        Tu playList esta vacia
+    </div>
+    <ul class="list" *ngIf="songs.length > 0">
+        <li class="row items" *ngFor=" let s of songs">
+            <div class="name">{{s.title}}</div>
+            <span class="artist">{{s.artist}}</span>
+            <div class="move">
+                <button class="icon" (click)="moveUp(s.id)">🔼</button>
+                <button class="icon" (click)="moveDown(s.id)">🔽</button>
+            </div>
+            <button class="link danger" (click)="del(s.id)">Quitar</button>
+        </li>
+    </ul>
+    <button class="btn outline" (click)="clearAll()">Vaciar</button>
+</section>

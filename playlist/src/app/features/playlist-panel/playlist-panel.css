@@ -1,0 +1,138 @@
+.card.cart {
+    background: #fff;
+    color: #222;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    max-width: 800px;
+    margin: 2rem auto;
+    font-family: "Poppins", sans-serif;
+    transition: all 0.3s ease;
+}
+
+.sec-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #ff4f70;
+    padding-left: 10px;
+    letter-spacing: 1px;
+    color: #333;
+}
+
+.empty {
+    text-align: center;
+    padding: 1.5rem;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 1px dashed #ccc;
+    font-size: 1rem;
+    color: #777;
+}
+
+.list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.items {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f8f8;
+    padding: 0.9rem 1.2rem;
+    border-radius: 10px;
+    margin-bottom: 0.8rem;
+    border: 1px solid #e4e4e4;
+    transition: all 0.25s ease;
+}
+
+.items:hover {
+    background: #fff5f7;
+    border-color: #ff4f70;
+    transform: translateY(-2px);
+}
+
+.name {
+    flex: 1;
+    font-weight: 600;
+    color: #111;
+}
+
+.artist {
+    color: #888;
+    font-size: 0.9rem;
+    margin-left: 0.8rem;
+}
+
+.move {
+    display: flex;
+    gap: 0.3rem;
+    margin-right: 0.8rem;
+}
+
+.icon {
+    background: #ff4f70;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 0.3rem 0.5rem;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.icon:hover {
+    background: #ff7c2a;
+    transform: scale(1.1);
+}
+
+.link.danger {
+    background: none;
+    border: none;
+    color: #ff4f70;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.link.danger:hover {
+    color: #ff7c2a;
+    text-decoration: underline;
+}
+
+.btn.outline {
+    margin-top: 1.2rem;
+    background: none;
+    border: 2px solid #ff4f70;
+    color: #ff4f70;
+    padding: 0.6rem 1.4rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+    transition: all 0.3s ease;
+}
+
+.btn.outline:hover {
+    background: #ff4f70;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .items {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .move {
+        margin: 0.5rem auto;
+    }
+
+    .btn.outline {
+        width: 100%;
+    }
+}
